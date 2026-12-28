@@ -1,6 +1,6 @@
 /* RF/4 iPad offline cache. All paths are relative so the app works in a sub-folder too. */
 'use strict';
-const CACHE = 'rf4-ipad-v2';
+const CACHE = 'rf4-ipad-v6';
 const ASSETS = [
   './',
   './index.html',
