@@ -1,0 +1,19 @@
+{
+  "name": "RF/4 · 射频四日冲刺工作台",
+  "short_name": "RF四日冲刺",
+  "description": "零基础四天射频冲刺：20 讲互动讲义、76 道专项题、45 分钟通关模拟与公式卡。",
+  "lang": "zh-CN",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3efe6",
+  "theme_color": "#0c2833",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {"src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
